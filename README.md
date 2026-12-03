@@ -1,1 +1,1 @@
-https://github.com/serkozlov/posmotri-v-okno
+https://github.com/serkozlov/posmotri-v-okno.git
